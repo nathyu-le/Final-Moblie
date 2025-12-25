@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Design.Light.NoActionBar"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".TatCaNhomSanPham_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".TatCaSanPham_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".TrangCaNhan_admin_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".TimKiemSanPham_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".DoiMatKhau_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".DanhMucSanPham_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".TrangCaNhan_nguoidung_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".ChiTietSanPham_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".TrangchuAdmin_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".DangKiTaiKhoan_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".SuaTaiKhoan_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".ThemTaiKhoan_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Taikhoan_admin_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".SuaSanPham_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".TrangchuNgdung_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".ThemSanPham_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".SuaNhomsanpham_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Nhomsanpham_admin_Actvity"
+            android:exported="false" />
+        <activity
+            android:name=".Test"
+            android:exported="false" />
+        <activity
+            android:name=".ThemNhomSanPham_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Login_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Sanpham_admin_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".LichSuXem_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
